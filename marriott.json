@@ -1,0 +1,81 @@
+{
+  "account": {
+    "name": "Marriott International",
+    "website": "https://www.marriott.com",
+    "industry": "Hospitality",
+    "vertical": "Hotel / Multi-Brand Hospitality",
+    "locationCount": 8700,
+    "headquarters": "Bethesda, MD",
+    "description": "The world's largest hotel company, operating over 8,700 properties across 30+ brands in 139 countries, including both corporate-managed and franchised properties.",
+    "archetype": "B",
+    "archetypeLabel": "Partial history — one early stage opp that went dead, no transcripts, one recent mid-level lead activity"
+  },
+
+  "opportunities": [
+    {
+      "id": "OPP-MAR-001",
+      "name": "Marriott — Guest Experience Intelligence Q1 2023",
+      "stage": "Dead",
+      "disposition": "No Decision",
+      "lossReason": "Ghosted / Unresponsive",
+      "dealValue": 480000,
+      "closeDate": "2023-04-30",
+      "followUpDate": "2024-01-01",
+      "decisionMakers": [
+        {
+          "name": "Patricia Lawson",
+          "title": "VP of Digital Guest Experience",
+          "role": "Initial Contact",
+          "status": "No longer at company"
+        }
+      ],
+      "winLossDescription": "Inbound inquiry from Patricia Lawson who had seen BirdEye at a hospitality conference. Had one introductory call, she requested a capabilities deck focused on multi-brand guest feedback management. Sent the deck, followed up three times over six weeks, never heard back. Patricia has since left Marriott. Deal was marked Dead — never entered active pipeline.",
+      "productsDiscussed": ["Surveys", "Insights AI", "Reviews AI"],
+      "competitorsMentioned": [],
+      "notes": "Original contact is gone. The problem she was exploring — managing guest feedback across 8,700 properties and 30+ brands — is almost certainly still unresolved at this scale. New entry point needed. The account has high strategic value and should be treated as a high-priority cold re-engagement with fresh contacts."
+    }
+  ],
+
+  "transcripts": [],
+
+  "leads": [
+    {
+      "id": "LEAD-MAR-001",
+      "contact": {
+        "name": "Daniel Ashford",
+        "title": "Senior Manager, Owner and Franchise Services",
+        "email": "dashford@marriott.com",
+        "phone": "301-555-0156",
+        "linkedIn": "linkedin.com/in/danielashford"
+      },
+      "leadSource": "Form Fill",
+      "channel": "Paid Search",
+      "campaignSource": "Google",
+      "campaignMedium": "CPC",
+      "campaignName": "US_EN_GS_P0_NB_GuestExperience_Hotel_Desktop_NA",
+      "clickURL": "https://birdeye.com/cmp/guest-experience-management-hotels/",
+      "leadURL": "https://birdeye.com/cmp/guest-experience-management-hotels/",
+      "MQLDate": "2026-01-07T08:55:00",
+      "buyingIntent": "Actively looking for a solution",
+      "formResponses": {
+        "numberOfLocations": "5000+",
+        "currentChallenge": "Our franchise owners are managing guest reviews independently with no consistency. Corporate has no real-time visibility into what guests are experiencing across brands.",
+        "whatAreYouLookingFor": "A platform that gives corporate visibility across all brands and properties while giving franchise owners the tools to respond at the property level.",
+        "timeline": "Next 3-6 months"
+      },
+      "signalStrength": "Medium",
+      "notes": "Daniel is a mid-level contact in Owner and Franchise Services — the department that sits between corporate and franchise operators. His pain point around franchise consistency and corporate visibility is exactly the problem BirdEye solves at scale. No transcript history exists. Original contact Patricia Lawson is gone. This is a fresh entry point into a strategically important account."
+    }
+  ],
+
+  "syntheticDataNotes": {
+    "archetype": "B",
+    "firstPartyRichness": "Partial",
+    "hasOpportunity": true,
+    "hasTranscript": false,
+    "hasLeadActivity": true,
+    "scoringContext": "High-value account with a cold history — original contact gone, no transcript, one new mid-level inbound signal. The account is massive (8,700 properties) and the problem Daniel is describing is real and unresolved at this scale. Score should reflect the opportunity size vs the weakness of first-party signals. Likely 5 out of 10 — high ceiling, low certainty.",
+    "outreachType": "Warm cold outreach — do not reference the dead 2023 opp since Daniel was not involved. Treat as fresh but use the account size and franchise complexity as the intelligence layer.",
+    "keyNarrative": "8,700 properties across 30 brands with no centralized guest experience visibility is an operational blind spot at massive scale. Daniel is the franchise liaison who lives this problem daily. Fresh entry point into a strategically critical account."
+  }
+}

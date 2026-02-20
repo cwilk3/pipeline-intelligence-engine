@@ -1,0 +1,112 @@
+{
+  "account": {
+    "name": "Heartland Dental",
+    "website": "https://www.heartland.com",
+    "industry": "Healthcare",
+    "vertical": "Dental / DSO",
+    "locationCount": 1700,
+    "headquarters": "Effingham, IL",
+    "description": "The largest dental support organization (DSO) in the US, supporting over 1,700 affiliated dental offices across 38 states with business and administrative services.",
+    "archetype": "C",
+    "archetypeLabel": "Cold with intent signals — no previous opportunity, no transcripts, three recent lead activities from two contacts showing clear buying behavior"
+  },
+
+  "opportunities": [],
+
+  "transcripts": [],
+
+  "leads": [
+    {
+      "id": "LEAD-HDC-001",
+      "contact": {
+        "name": "Michelle Torres",
+        "title": "Director of Patient Experience",
+        "email": "mtorres@heartland.com",
+        "phone": "217-555-0274",
+        "linkedIn": "linkedin.com/in/michelletorres"
+      },
+      "leadSource": "Form Fill",
+      "channel": "Paid Search",
+      "campaignSource": "Google",
+      "campaignMedium": "CPC",
+      "campaignName": "US_EN_GS_P0_NB_PatientExperience_DSO_Desktop_NA",
+      "clickURL": "https://birdeye.com/cmp/patient-experience-management-dental/",
+      "leadURL": "https://birdeye.com/cmp/patient-experience-management-dental/",
+      "MQLDate": "2025-12-10T10:20:00",
+      "buyingIntent": "Actively looking for a solution",
+      "formResponses": {
+        "numberOfLocations": "1500+",
+        "currentChallenge": "We have no standardized way to measure patient satisfaction across our affiliated offices. Every office does something different and we have no visibility at the DSO level.",
+        "whatAreYouLookingFor": "A patient feedback platform that gives affiliated offices the tools to collect feedback and gives DSO leadership a consolidated view.",
+        "timeline": "Next 3-6 months"
+      },
+      "signalStrength": "High",
+      "notes": "Michelle is actively searching for a patient experience solution. Her DSO-level visibility concern is exactly what BirdEye Insights AI addresses. No prior relationship exists — this is a fresh inbound signal from a decision-adjacent contact."
+    },
+    {
+      "id": "LEAD-HDC-002",
+      "contact": {
+        "name": "Michelle Torres",
+        "title": "Director of Patient Experience",
+        "email": "mtorres@heartland.com",
+        "phone": "217-555-0274",
+        "linkedIn": "linkedin.com/in/michelletorres"
+      },
+      "leadSource": "Webinar Registration",
+      "channel": "Email",
+      "campaignSource": "Marketo",
+      "campaignMedium": "Email",
+      "campaignName": "US_EN_EM_Webinar_PatientFeedback_DSO_2025",
+      "clickURL": "https://birdeye.com/webinar/patient-feedback-dso-2025/",
+      "leadURL": "https://birdeye.com/webinar/patient-feedback-dso-2025/",
+      "MQLDate": "2026-01-08T14:00:00",
+      "buyingIntent": "Actively looking for a solution",
+      "formResponses": {
+        "numberOfLocations": "1500+",
+        "currentChallenge": "Same as before — need a consolidated patient experience view across all affiliated practices.",
+        "whatAreYouLookingFor": "Benchmarking tools to compare patient satisfaction across offices and identify which ones need support.",
+        "timeline": "Next 1-3 months"
+      },
+      "signalStrength": "High",
+      "notes": "Michelle has now engaged twice in 30 days — form fill in December and webinar registration in January. Her timeline has shortened from 3-6 months to 1-3 months. Urgency is building. This contact should be prioritized for immediate outreach."
+    },
+    {
+      "id": "LEAD-HDC-003",
+      "contact": {
+        "name": "Kevin Park",
+        "title": "VP of Operations",
+        "email": "kpark@heartland.com",
+        "phone": "217-555-0388",
+        "linkedIn": "linkedin.com/in/kevinpark"
+      },
+      "leadSource": "Content Download",
+      "channel": "Organic Search",
+      "campaignSource": "SEO",
+      "campaignMedium": "Organic",
+      "campaignName": "US_EN_SEO_Content_DSOOperations_2025",
+      "clickURL": "https://birdeye.com/resources/dso-operations-guide/",
+      "leadURL": "https://birdeye.com/resources/dso-operations-guide/",
+      "MQLDate": "2026-01-19T16:30:00",
+      "buyingIntent": "Researching solutions",
+      "formResponses": {
+        "numberOfLocations": "1500+",
+        "currentChallenge": "Managing quality and consistency across 1,700 affiliated offices requires better intelligence than what we currently have.",
+        "whatAreYouLookingFor": "Operational dashboards that surface performance issues at the office level before they become systemic problems.",
+        "timeline": "Next 6 months"
+      },
+      "signalStrength": "Medium",
+      "notes": "Kevin is a VP-level contact — above Michelle in seniority and likely closer to the economic buying decision. He downloaded an operations guide focused on DSO management. His pain around operational intelligence and early warning maps directly to Insights AI. Two contacts from the same account showing active intent in a 40-day window with escalating urgency from Michelle is a strong combined signal."
+    }
+  ],
+
+  "syntheticDataNotes": {
+    "archetype": "C",
+    "firstPartyRichness": "Intent signals only — no opp, no transcript",
+    "hasOpportunity": false,
+    "hasTranscript": false,
+    "hasLeadActivity": true,
+    "scoringContext": "No prior relationship but three strong inbound signals in 40 days from two contacts at different seniority levels. Michelle has engaged twice with shortening timelines — clear buying urgency. Kevin at VP level has independently shown intent on an ops intelligence angle. Score should reflect strong intent signals without confirmed budget or stakeholder map. Likely 7 out of 10.",
+    "outreachType": "Sharp cold outreach that feels research-led — no reference to prior relationship, lead with DSO-specific intelligence, speak to both the patient experience angle (Michelle) and the ops intelligence angle (Kevin) with tailored messaging per contact",
+    "keyNarrative": "No prior relationship but Michelle has engaged twice in 30 days with shortening urgency and Kevin has independently shown VP-level intent. Three signals, two contacts, one clear problem. Strike now."
+  }
+}

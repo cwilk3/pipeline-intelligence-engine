@@ -1,0 +1,185 @@
+{
+  "account": {
+    "name": "Planet Fitness",
+    "website": "https://www.planetfitness.com",
+    "industry": "Fitness",
+    "vertical": "Fitness / Franchise",
+    "locationCount": 2400,
+    "headquarters": "Hampton, NH",
+    "description": "The largest fitness club franchisor in the US by number of members, operating over 2,400 locations across all 50 states and several international markets under a franchise model.",
+    "archetype": "A",
+    "archetypeLabel": "Rich history — previous opp reached Negotiate stage, two transcripts, two active lead contacts"
+  },
+
+  "opportunities": [
+    {
+      "id": "OPP-PF-001",
+      "name": "Planet Fitness — Member Experience Platform Q2 2024",
+      "stage": "Closed Lost",
+      "disposition": "Lost to Competitor",
+      "lossReason": "Chose Competitor",
+      "dealValue": 320000,
+      "closeDate": "2024-08-01",
+      "followUpDate": "2025-08-01",
+      "decisionMakers": [
+        {
+          "name": "Carla Montenegro",
+          "title": "SVP of Marketing",
+          "role": "Economic Buyer",
+          "status": "Made final call, chose Yext"
+        },
+        {
+          "name": "Jason Holt",
+          "title": "Director of Member Experience",
+          "role": "Champion",
+          "status": "Was internal advocate, still at company"
+        }
+      ],
+      "winLossDescription": "Full competitive evaluation against Yext and Reputation.com. Jason Holt ran the evaluation and ranked BirdEye first across all criteria. Carla Montenegro overruled the recommendation citing Yext's deeper listings infrastructure and an existing enterprise agreement that gave them favorable pricing on the Yext bundle. BirdEye lost on procurement leverage not product fit. Jason told the AE privately he was disappointed and that the member experience capabilities in BirdEye had no equivalent in Yext.",
+      "productsDiscussed": ["Reviews AI", "Listings AI", "Surveys", "Social AI", "Insights AI"],
+      "competitorsMentioned": ["Yext", "Reputation.com"],
+      "notes": "Yext contracts at enterprise level are typically 2-3 years. Follow-up date set for August 2025 to align with likely renewal window. Jason Holt is a key re-entry point. The member experience gap BirdEye solves has not gone away — Yext does not have an equivalent capability. Re-engagement should be patient and build toward the renewal window."
+    }
+  ],
+
+  "transcripts": [
+    {
+      "id": "TRANSCRIPT-PF-001",
+      "callDate": "2024-05-09",
+      "callType": "Discovery",
+      "durationMinutes": 51,
+      "participants": [
+        { "name": "Cole (BirdEye AE)", "role": "Seller" },
+        { "name": "Jason Holt", "title": "Director of Member Experience", "role": "Prospect" }
+      ],
+      "keySignals": {
+        "budgetMentioned": true,
+        "budgetContext": "Jason indicated budget of $280K-$350K was available for a platform that could consolidate their current tools.",
+        "timelineMentioned": true,
+        "timelineContext": "Decision needed by end of Q2 to align with franchise conference in September where they planned to announce the new platform.",
+        "objections": [
+          "Our franchisees already feel overwhelmed by corporate mandates — adoption is always our biggest challenge.",
+          "We have a partial solution with Yext for listings but member feedback is completely unmanaged."
+        ],
+        "competitorsMentioned": ["Yext"],
+        "currentSpend": "$95K annually with Yext for listings only. No current spend on member feedback or surveys.",
+        "followUpRequests": [
+          "Jason asked for fitness-specific member experience benchmarks.",
+          "Requested a demo showing how surveys tie to location-level performance scores.",
+          "Asked about franchise admin controls — what can corporate mandate vs what franchisee controls."
+        ],
+        "painPointsExpressed": [
+          "2,400 locations with no standardized way to collect or act on member feedback.",
+          "Negative member experiences showing up in public reviews before internal teams know about them.",
+          "No early warning system for member churn at the location level.",
+          "Franchise operators are independently responding to reviews with off-brand messaging."
+        ],
+        "sentiment": "Highly engaged — Jason was frustrated with the status quo and actively looking for a solution"
+      },
+      "summary": "Jason is a motivated champion with clear budget and a real pain. The member experience gap at Planet Fitness is significant — 2,400 locations with no standardized feedback loop and no early warning system for churn. Yext covers listings but has no member experience or survey capability. BirdEye fills that gap exactly. The risk is procurement politics at the SVP level."
+    },
+    {
+      "id": "TRANSCRIPT-PF-002",
+      "callDate": "2024-07-02",
+      "callType": "Negotiate",
+      "durationMinutes": 44,
+      "participants": [
+        { "name": "Cole (BirdEye AE)", "role": "Seller" },
+        { "name": "Jason Holt", "title": "Director of Member Experience", "role": "Prospect" },
+        { "name": "Carla Montenegro", "title": "SVP of Marketing", "role": "Economic Buyer" }
+      ],
+      "keySignals": {
+        "budgetMentioned": true,
+        "budgetContext": "Carla confirmed $320K was approved but mentioned Yext had come back with a bundled renewal offer.",
+        "timelineMentioned": true,
+        "timelineContext": "Carla wanted a final decision within two weeks.",
+        "objections": [
+          "Carla: We already have Yext in place and they came back with a bundle that adds survey functionality for incremental cost.",
+          "Carla: Switching platforms at our scale is a significant change management undertaking. I need the ROI to be undeniable.",
+          "Carla: What does your implementation timeline look like for 2,400 locations?"
+        ],
+        "competitorsMentioned": ["Yext"],
+        "currentSpend": "$95K with Yext",
+        "followUpRequests": [
+          "Carla asked for a detailed implementation plan for large franchise systems.",
+          "Requested a true cost of ownership comparison vs the Yext bundle.",
+          "Asked for three enterprise franchise references."
+        ],
+        "painPointsExpressed": [
+          "Carla acknowledged that Yext's survey addition was a last-minute add-on and she had questions about its depth.",
+          "Jason pushed back on the Yext bundle noting their survey capability was basic compared to BirdEye."
+        ],
+        "sentiment": "Competitive and tense — Yext had re-engaged aggressively and BirdEye was on defense"
+      },
+      "summary": "Yext played a classic incumbent renewal move — came back with a bundle at favorable pricing when they sensed they were losing. Carla chose the path of least resistance. Jason was overruled and was visibly frustrated. The Yext survey capability is a bolt-on with limited depth — this will become apparent to Jason within 12 months of their renewal. Re-engagement timing should align with that realization."
+    }
+  ],
+
+  "leads": [
+    {
+      "id": "LEAD-PF-001",
+      "contact": {
+        "name": "Jason Holt",
+        "title": "Director of Member Experience",
+        "email": "jholt@planetfitness.com",
+        "phone": "603-555-0284",
+        "linkedIn": "linkedin.com/in/jasonholt"
+      },
+      "leadSource": "Webinar Registration",
+      "channel": "Email",
+      "campaignSource": "Marketo",
+      "campaignMedium": "Email",
+      "campaignName": "US_EN_EM_Webinar_MemberExperience_Fitness_2025",
+      "clickURL": "https://birdeye.com/webinar/member-experience-fitness-2025/",
+      "leadURL": "https://birdeye.com/webinar/member-experience-fitness-2025/",
+      "MQLDate": "2025-10-14T13:00:00",
+      "buyingIntent": "Researching solutions",
+      "formResponses": {
+        "numberOfLocations": "2000+",
+        "currentChallenge": "Our current member feedback tools are not giving us the location-level visibility we need to get ahead of churn.",
+        "whatAreYouLookingFor": "Proactive member experience monitoring with location-level alerting.",
+        "timeline": "Next 6-12 months"
+      },
+      "signalStrength": "High",
+      "notes": "Jason re-engaged inbound 14 months after the deal closed. His form response confirms the Yext survey bolt-on is not delivering the visibility he needed. He is already thinking about the next evaluation cycle. This is the signal to start warming the relationship before the formal renewal window opens."
+    },
+    {
+      "id": "LEAD-PF-002",
+      "contact": {
+        "name": "Stephanie Roark",
+        "title": "Director of Franchise Operations",
+        "email": "sroark@planetfitness.com",
+        "phone": "603-555-0317",
+        "linkedIn": "linkedin.com/in/stephanieroark"
+      },
+      "leadSource": "Content Download",
+      "channel": "Organic Search",
+      "campaignSource": "SEO",
+      "campaignMedium": "Organic",
+      "campaignName": "US_EN_SEO_Content_FranchiseOps_2025",
+      "clickURL": "https://birdeye.com/resources/franchise-operations-guide/",
+      "leadURL": "https://birdeye.com/resources/franchise-operations-guide/",
+      "MQLDate": "2025-12-02T09:30:00",
+      "buyingIntent": "Researching solutions",
+      "formResponses": {
+        "numberOfLocations": "2000+",
+        "currentChallenge": "Getting consistent operational standards across franchisees is a constant battle — especially around customer-facing processes.",
+        "whatAreYouLookingFor": "Operational intelligence tools that give us visibility without micromanaging franchisees.",
+        "timeline": "Next 6-12 months"
+      },
+      "signalStrength": "Medium",
+      "notes": "Stephanie is a new contact from Franchise Operations — a different department than Jason. Her pain is around operational consistency which maps to Insights AI and Surveys. Two active contacts from different departments in a 60-day window approaching the likely Yext renewal date is a strong combined signal."
+    }
+  ],
+
+  "syntheticDataNotes": {
+    "archetype": "A",
+    "firstPartyRichness": "Rich",
+    "hasOpportunity": true,
+    "hasTranscript": true,
+    "hasLeadActivity": true,
+    "scoringContext": "A $320K deal reached Negotiate and was lost to an incumbent bundle play. The original champion Jason Holt has re-engaged inbound and his form response confirms the Yext survey capability is underdelivering. A second new contact from Franchise Operations has also shown intent. Yext renewal window is approaching. Score should be 9 out of 10.",
+    "outreachType": "Warm re-engagement — build toward the renewal window, arm Jason with a clear comparison story, introduce the ops angle to Stephanie",
+    "keyNarrative": "Yext won on procurement leverage not product fit. Jason knew it and said so. Now he is back inbound 14 months later with the exact complaint that BirdEye would have solved. The renewal window is approaching. This is a high-priority recovery."
+  }
+}

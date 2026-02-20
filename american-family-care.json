@@ -1,0 +1,28 @@
+{
+  "account": {
+    "name": "American Family Care",
+    "website": "https://www.afcurgentcare.com",
+    "industry": "Healthcare",
+    "vertical": "Urgent Care / Franchise",
+    "locationCount": 450,
+    "headquarters": "Birmingham, AL",
+    "description": "One of the largest urgent care franchise networks in the US, operating approximately 450 clinics across 30 states under the AFC Urgent Care brand, serving over 3 million patients annually.",
+    "archetype": "D",
+    "archetypeLabel": "Truly cold — no previous opportunity, no transcripts, no lead activity. Research-driven outreach only."
+  },
+
+  "opportunities": [],
+  "transcripts": [],
+  "leads": [],
+
+  "syntheticDataNotes": {
+    "archetype": "D",
+    "firstPartyRichness": "None",
+    "hasOpportunity": false,
+    "hasTranscript": false,
+    "hasLeadActivity": false,
+    "scoringContext": "Zero first-party data. Score driven entirely by third-party research. AFC Urgent Care is a fast-growing urgent care franchise in a highly competitive local healthcare market where patients make decisions based on proximity, wait times, and online reputation. Their franchise model creates real corporate vs franchisee tension around brand consistency. ICP fit is strong but no intent signals exist. Score should reflect ICP fit vs zero intent. Likely 4 out of 10.",
+    "outreachType": "Sharp cold outreach — research-driven only. Marketing angle is patient acquisition through local search and competitive visibility in crowded urgent care markets. Ops angle is brand consistency and patient experience standardization across franchise clinics without overburdening clinic operators.",
+    "keyNarrative": "450 urgent care clinics competing for patients in local markets where the decision happens on Google in under 30 seconds. New patient acquisition is almost entirely driven by local search presence, star ratings, and visible reviews. Zero relationship history — the play is a research-led insight that connects their local market competitive reality to a business outcome they cannot ignore."
+  }
+}

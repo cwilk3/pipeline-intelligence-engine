@@ -1,0 +1,28 @@
+{
+  "account": {
+    "name": "European Wax Center",
+    "website": "https://www.waxcenter.com",
+    "industry": "Beauty / Wellness",
+    "vertical": "Personal Care / Franchise",
+    "locationCount": 1000,
+    "headquarters": "Hallandale Beach, FL",
+    "description": "The largest franchisor of out-of-home waxing services in the US, operating approximately 1,000 franchise centers across 45 states.",
+    "archetype": "D",
+    "archetypeLabel": "Truly cold — no previous opportunity, no transcripts, no lead activity. Research-driven outreach only."
+  },
+
+  "opportunities": [],
+  "transcripts": [],
+  "leads": [],
+
+  "syntheticDataNotes": {
+    "archetype": "D",
+    "firstPartyRichness": "None",
+    "hasOpportunity": false,
+    "hasTranscript": false,
+    "hasLeadActivity": false,
+    "scoringContext": "Zero first-party data. Score driven entirely by third-party research signals. European Wax Center is a high-growth franchise brand with significant location density and a service model that is highly dependent on local reputation and new guest acquisition. Their ICP fit is strong — 1,000 locations, franchise model, service industry, guest experience driven. Score should reflect ICP fit vs zero intent signals. Likely 4 out of 10.",
+    "outreachType": "Sharp cold outreach — entirely research-driven, no reference to any prior relationship, must lead with a specific business insight that shows homework was done. Lead with conversion and new guest acquisition angle for Marketing, operational consistency angle for Ops.",
+    "keyNarrative": "Zero relationship history but a textbook ICP. 1,000 franchise waxing centers where new guest acquisition is driven almost entirely by local search presence and peer recommendations. Any gap in local visibility or inconsistent guest experience across locations directly translates to lost revenue. The business case is obvious — the entry point is finding the right contact and leading with the right insight."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "account": {
+    "name": "Taco Bell",
+    "website": "https://www.tacobell.com",
+    "industry": "Quick Service Restaurant",
+    "vertical": "QSR / Franchise",
+    "locationCount": 8500,
+    "headquarters": "Irvine, CA",
+    "description": "One of the largest quick service restaurant chains in the world, operating approximately 8,500 locations in the US — the vast majority franchised — as a subsidiary of Yum! Brands.",
+    "archetype": "D",
+    "archetypeLabel": "Truly cold — no previous opportunity, no transcripts, no lead activity. Research-driven outreach only."
+  },
+
+  "opportunities": [],
+  "transcripts": [],
+  "leads": [],
+
+  "syntheticDataNotes": {
+    "archetype": "D",
+    "firstPartyRichness": "None",
+    "hasOpportunity": false,
+    "hasTranscript": false,
+    "hasLeadActivity": false,
+    "scoringContext": "Zero first-party data. Score driven entirely by third-party research. Taco Bell is a massive QSR franchise with 8,500 locations where digital presence and local discoverability drive foot traffic directly. Their franchise model creates the same consistency and visibility challenges BirdEye solves for other franchise brands. However as a Yum! Brands subsidiary, enterprise procurement is complex and likely involves multiple layers of approval. Score should reflect ICP fit vs procurement complexity and zero intent signals. Likely 3 out of 10.",
+    "outreachType": "Sharp cold outreach — research-driven only. Lead with the connection between local digital presence and foot traffic conversion for QSR. Marketing angle is new customer acquisition through local search. Ops angle is consistency across 8,500 franchise locations without corporate bandwidth to monitor each one.",
+    "keyNarrative": "8,500 QSR locations where new customer decisions are made in seconds on a phone screen. Any gap in local search visibility or inconsistent location data directly translates to lost foot traffic. Zero relationship history — entry point is a research-led insight that makes the right contact stop and think."
+  }
+}

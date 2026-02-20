@@ -1,0 +1,156 @@
+{
+  "account": {
+    "name": "Midas",
+    "website": "https://www.midas.com",
+    "industry": "Automotive Services",
+    "vertical": "Auto Repair / Franchise",
+    "locationCount": 1200,
+    "headquarters": "Palm Beach Gardens, FL",
+    "description": "One of the most recognized automotive service brands in North America, operating over 1,200 franchised locations offering oil changes, brakes, tires, and general repair services.",
+    "archetype": "A",
+    "archetypeLabel": "Rich history — previous opp reached Acceptance stage, two transcripts, one high-intent lead from a new contact"
+  },
+
+  "opportunities": [
+    {
+      "id": "OPP-MID-001",
+      "name": "Midas — Reviews & Listings Enterprise Q1 2024",
+      "stage": "Closed Lost",
+      "disposition": "No Decision",
+      "lossReason": "Budget Frozen",
+      "dealValue": 156000,
+      "closeDate": "2024-03-15",
+      "followUpDate": "2024-10-01",
+      "decisionMakers": [
+        {
+          "name": "Derek Paulson",
+          "title": "VP of Franchise Operations",
+          "role": "Economic Buyer",
+          "status": "Engaged, went dark after budget freeze"
+        },
+        {
+          "name": "Amy Chen",
+          "title": "Director of Digital Marketing",
+          "role": "Champion",
+          "status": "Strong advocate, still at company"
+        }
+      ],
+      "winLossDescription": "Deal progressed well through Discovery and Align with strong champion engagement from Amy Chen. Derek Paulson was aligned in principle but a company-wide budget freeze in February 2024 killed discretionary spend for all new vendor contracts. Amy confirmed BirdEye was the preferred solution and that the problem had not gone away. She said to re-engage in Q4 when the new budget cycle opened. No competitor was selected — the problem just went unsolved.",
+      "productsDiscussed": ["Reviews AI", "Listings AI", "Social AI"],
+      "competitorsMentioned": ["Podium"],
+      "notes": "Amy Chen is a warm champion who was sold on BirdEye before the freeze. Derek Paulson approved the evaluation but never made it to a final buying conversation. Re-engagement should be direct — acknowledge the freeze, show what has changed, and give Amy the ammunition to rebuild the internal case for the new budget cycle."
+    }
+  ],
+
+  "transcripts": [
+    {
+      "id": "TRANSCRIPT-MID-001",
+      "callDate": "2024-01-18",
+      "callType": "Discovery",
+      "durationMinutes": 42,
+      "participants": [
+        { "name": "Cole (BirdEye AE)", "role": "Seller" },
+        { "name": "Amy Chen", "title": "Director of Digital Marketing", "role": "Prospect" }
+      ],
+      "keySignals": {
+        "budgetMentioned": true,
+        "budgetContext": "Amy indicated a budget range of $120K-$160K was available pending VP approval.",
+        "timelineMentioned": true,
+        "timelineContext": "Amy wanted to have something in place by Q2 to align with the summer service season.",
+        "objections": [
+          "Our franchisees are independent operators — getting them to adopt a new tool is always a challenge.",
+          "We have been evaluating Podium but their pricing model does not work well for franchise systems."
+        ],
+        "competitorsMentioned": ["Podium"],
+        "currentSpend": "No centralized spend — individual franchisees managing their own reviews and listings independently.",
+        "followUpRequests": [
+          "Amy asked for franchise-specific case studies showing adoption rates.",
+          "Requested a demo of the franchisee-level dashboard vs corporate rollup view.",
+          "Asked how BirdEye handles franchisee billing — corporate vs individual."
+        ],
+        "painPointsExpressed": [
+          "1,200 franchise locations with completely inconsistent online presence — some locations have 4.8 stars, others have 3.1.",
+          "Corporate has no visibility into what individual franchisees are doing on review response.",
+          "Negative reviews at individual locations are damaging the national brand without corporate knowing until it goes viral.",
+          "Franchisees are not motivated to manage reviews on their own — there is no accountability structure."
+        ],
+        "sentiment": "Very engaged — Amy had done her research and came prepared with specific questions"
+      },
+      "summary": "Amy is a knowledgeable champion who understands the franchise-specific complexity of the problem. The core pain is brand consistency across 1,200 independently operated locations. Podium was in the evaluation but their per-location pricing model does not scale economically for a franchise system of this size. BirdEye has a structural pricing advantage. The deal died on timing not fit."
+    },
+    {
+      "id": "TRANSCRIPT-MID-002",
+      "callDate": "2024-02-22",
+      "callType": "Align",
+      "durationMinutes": 31,
+      "participants": [
+        { "name": "Cole (BirdEye AE)", "role": "Seller" },
+        { "name": "Amy Chen", "title": "Director of Digital Marketing", "role": "Prospect" },
+        { "name": "Derek Paulson", "title": "VP of Franchise Operations", "role": "Economic Buyer" }
+      ],
+      "keySignals": {
+        "budgetMentioned": true,
+        "budgetContext": "Derek confirmed the budget range Amy had shared but mentioned a company-wide spending review was underway.",
+        "timelineMentioned": true,
+        "timelineContext": "Derek said they would know more about budget availability by end of February.",
+        "objections": [
+          "Derek: If we roll this out corporate-wide, we need buy-in from the Franchise Advisory Council before we can mandate adoption.",
+          "Derek: I want to see ROI data specific to automotive franchise brands before I take this to the FAC."
+        ],
+        "competitorsMentioned": [],
+        "currentSpend": null,
+        "followUpRequests": [
+          "Derek asked for automotive franchise ROI data.",
+          "Amy asked for a rollout plan showing phased franchise adoption."
+        ],
+        "painPointsExpressed": [
+          "Derek acknowledged that brand inconsistency across franchise locations is their single biggest reputational risk.",
+          "He mentioned three specific markets where low-rated locations were losing corporate fleet accounts."
+        ],
+        "sentiment": "Positive but cautious — Derek was interested but clearly managing internal politics around the FAC"
+      },
+      "summary": "Derek is a pragmatic buyer who needs proof points and a clear rollout strategy before he can move. The Franchise Advisory Council is the real gating mechanism — any corporate-mandated tool needs FAC approval. Amy understands this and was prepared to navigate it. The budget freeze killed the momentum before they could get to FAC presentation. Re-engagement should lead with automotive franchise ROI data and a phased rollout framework that makes the FAC conversation easier."
+    }
+  ],
+
+  "leads": [
+    {
+      "id": "LEAD-MID-001",
+      "contact": {
+        "name": "Brian Kowalski",
+        "title": "Regional Marketing Manager",
+        "email": "bkowalski@midas.com",
+        "phone": "561-555-0193",
+        "linkedIn": "linkedin.com/in/briankowalski"
+      },
+      "leadSource": "Form Fill",
+      "channel": "Paid Search",
+      "campaignSource": "Google",
+      "campaignMedium": "CPC",
+      "campaignName": "US_EN_GS_P0_NB_Reviews_Franchise_Desktop_NA",
+      "clickURL": "https://birdeye.com/cmp/franchise-reputation-management/",
+      "leadURL": "https://birdeye.com/cmp/franchise-reputation-management/",
+      "MQLDate": "2026-01-28T11:45:00",
+      "buyingIntent": "Actively looking for a solution",
+      "formResponses": {
+        "numberOfLocations": "1000+",
+        "currentChallenge": "Our franchise locations are managing reviews independently and the brand inconsistency is becoming a serious problem.",
+        "whatAreYouLookingFor": "A centralized platform that gives corporate visibility and control without taking autonomy away from franchisees.",
+        "timeline": "Next 1-3 months"
+      },
+      "signalStrength": "High",
+      "notes": "Brian is a new contact not previously engaged. His form response almost word-for-word mirrors the pain Amy Chen expressed in the original discovery call. The problem has clearly not been solved in the two years since the budget freeze. High priority re-engagement — both the original champion Amy and a new contact Brian are now active signals at the same account."
+    }
+  ],
+
+  "syntheticDataNotes": {
+    "archetype": "A",
+    "firstPartyRichness": "Rich",
+    "hasOpportunity": true,
+    "hasTranscript": true,
+    "hasLeadActivity": true,
+    "scoringContext": "A $156K deal reached Acceptance stage and died on a budget freeze with no competitor selected. The original champion Amy Chen is still at the company and was sold on BirdEye before the freeze. A new contact Brian Kowalski has now inbound-engaged on the same pain point. Two years after the freeze the problem remains unsolved. Score should be 8 out of 10.",
+    "outreachType": "Warm re-engagement — acknowledge the prior relationship, lead with what has changed, arm Amy to rebuild the internal case and navigate the FAC",
+    "keyNarrative": "The budget freeze killed momentum but not the problem. Midas still has 1,200 franchise locations with inconsistent brand presence and no centralized control. Amy Chen was sold on BirdEye before the freeze and Brian Kowalski just inbound-engaged on the same pain. The window is open."
+  }
+}

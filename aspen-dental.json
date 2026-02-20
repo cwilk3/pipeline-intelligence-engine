@@ -1,0 +1,185 @@
+{
+  "account": {
+    "name": "Aspen Dental",
+    "website": "https://www.aspendental.com",
+    "industry": "Healthcare",
+    "vertical": "Dental / Multi-Location Healthcare",
+    "locationCount": 1000,
+    "headquarters": "Chicago, IL",
+    "description": "One of the largest and fastest-growing dental care brands in the US, operating over 1,000 offices across 46 states under a dental service organization (DSO) model.",
+    "archetype": "A",
+    "archetypeLabel": "Rich history — previous opp reached Negotiate stage, two Gong transcripts, multiple lead activities from two contacts"
+  },
+
+  "opportunities": [
+    {
+      "id": "OPP-ASD-001",
+      "name": "Aspen Dental — Enterprise Platform Q3 2024",
+      "stage": "Closed Lost",
+      "disposition": "Lost to Competitor",
+      "lossReason": "Chose Competitor",
+      "dealValue": 210000,
+      "closeDate": "2024-09-30",
+      "followUpDate": "2025-03-01",
+      "decisionMakers": [
+        {
+          "name": "Rachel Simmons",
+          "title": "VP of Marketing",
+          "role": "Economic Buyer",
+          "status": "Engaged but chose competitor"
+        },
+        {
+          "name": "Tom Garrity",
+          "title": "Director of Digital Experience",
+          "role": "Champion",
+          "status": "Strong internal advocate, lost influence at final stage"
+        }
+      ],
+      "winLossDescription": "Ran a full competitive evaluation against Reputation.com. Tom Garrity was a strong internal champion and pushed BirdEye through to Negotiate. Rachel Simmons ultimately made the final call and chose Reputation.com citing deeper enterprise reporting and an existing relationship with their CSM. Price was not the issue — BirdEye was actually lower. Lost on perceived enterprise maturity and an incumbent relationship. Tom was frustrated with the outcome and told the AE he still believed BirdEye was the better product.",
+      "productsDiscussed": ["Reviews AI", "Listings AI", "Surveys", "Insights AI", "Social AI"],
+      "competitorsMentioned": ["Reputation.com"],
+      "notes": "Tom Garrity remains a potential re-entry point. He was vocal about his preference for BirdEye and was overruled. Rachel Simmons is the real decision maker. Any re-engagement needs to go above Tom and speak directly to Rachel's enterprise reporting concerns. Reputation.com contracts are typically 2 years — follow-up date set for March 2025 to catch them at renewal window."
+    }
+  ],
+
+  "transcripts": [
+    {
+      "id": "TRANSCRIPT-ASD-001",
+      "callDate": "2024-07-11",
+      "callType": "Discovery",
+      "durationMinutes": 47,
+      "participants": [
+        { "name": "Cole (BirdEye AE)", "role": "Seller" },
+        { "name": "Tom Garrity", "title": "Director of Digital Experience", "role": "Prospect" }
+      ],
+      "keySignals": {
+        "budgetMentioned": true,
+        "budgetContext": "Tom indicated they had a budget range of $180K-$220K annually for a platform that could consolidate their current stack.",
+        "timelineMentioned": true,
+        "timelineContext": "Looking to make a decision before end of Q3 to align with their annual planning cycle.",
+        "objections": [
+          "We are currently using three separate tools and the consolidation risk is a concern for our IT team.",
+          "Our VP needs to see enterprise-grade reporting before she will sign off on anything."
+        ],
+        "competitorsMentioned": ["Reputation.com", "Podium"],
+        "currentSpend": "Approximately $175K annually across three separate tools — review management, listings, and patient surveys.",
+        "followUpRequests": [
+          "Tom asked for an enterprise reporting demo specifically for DSO-level rollup views.",
+          "Requested two dental DSO customer references.",
+          "Asked for a consolidation roadmap showing how BirdEye replaces their current stack."
+        ],
+        "painPointsExpressed": [
+          "Managing patient experience data across 1,000 offices with no unified view.",
+          "Survey results, review data, and listings all living in separate platforms with no cross-reference capability.",
+          "Regional managers spending 4-5 hours per week manually pulling reports from multiple systems.",
+          "No way to identify which offices are underperforming on patient satisfaction until it shows up in reviews."
+        ],
+        "sentiment": "Very positive — Tom was enthusiastic and clearly had done research on BirdEye before the call"
+      },
+      "summary": "Tom is a strong champion with a clear business case and budget authority at his level. The real challenge is Rachel Simmons one level above him who has not been on a call yet and has an existing relationship with Reputation.com. The pain is real and the budget is there. Winning this deal requires getting Rachel on a call and addressing enterprise reporting head-on before the competition does."
+    },
+    {
+      "id": "TRANSCRIPT-ASD-002",
+      "callDate": "2024-08-29",
+      "callType": "Negotiate",
+      "durationMinutes": 38,
+      "participants": [
+        { "name": "Cole (BirdEye AE)", "role": "Seller" },
+        { "name": "Tom Garrity", "title": "Director of Digital Experience", "role": "Prospect" },
+        { "name": "Rachel Simmons", "title": "VP of Marketing", "role": "Economic Buyer" }
+      ],
+      "keySignals": {
+        "budgetMentioned": true,
+        "budgetContext": "Rachel confirmed budget was approved at $200K. Price was not an objection.",
+        "timelineMentioned": true,
+        "timelineContext": "Rachel wanted a decision by September 30.",
+        "objections": [
+          "Rachel: Our current Reputation.com rep has been with us for three years. Switching means retraining 1,000 office managers.",
+          "Rachel: I need to see reporting that matches what our board expects — system-wide NPS rollup, office-level benchmarking, and trend analysis by region.",
+          "Rachel: What happens to our data if we switch? I am not comfortable with a migration that disrupts our Q4 patient experience initiatives."
+        ],
+        "competitorsMentioned": ["Reputation.com"],
+        "currentSpend": "$175K with current stack",
+        "followUpRequests": [
+          "Rachel asked for a data migration plan in writing.",
+          "Requested a side-by-side reporting comparison vs Reputation.com.",
+          "Asked for implementation timeline and dedicated CSM assignment."
+        ],
+        "painPointsExpressed": [
+          "Rachel acknowledged their current reporting is inadequate but is risk-averse about switching.",
+          "Tom pushed back on Rachel internally during the call — visible tension around the decision."
+        ],
+        "sentiment": "Tense — Rachel was skeptical, Tom was advocating strongly for BirdEye, deal was on the knife's edge"
+      },
+      "summary": "This call revealed the real dynamic. Tom is all-in on BirdEye but Rachel controls the decision and has incumbent loyalty to Reputation.com. BirdEye lost because the reporting comparison and migration plan arrived too late and Reputation.com had already re-engaged Rachel directly with a renewal offer. Re-engagement strategy should target Rachel directly, lead with what has changed in BirdEye's enterprise reporting since Q3 2024, and acknowledge the switching concern head-on rather than avoiding it."
+    }
+  ],
+
+  "leads": [
+    {
+      "id": "LEAD-ASD-001",
+      "contact": {
+        "name": "Tom Garrity",
+        "title": "Director of Digital Experience",
+        "email": "tgarrity@aspendental.com",
+        "phone": "312-555-0247",
+        "linkedIn": "linkedin.com/in/tomgarrity"
+      },
+      "leadSource": "Form Fill",
+      "channel": "Paid Search",
+      "campaignSource": "Google",
+      "campaignMedium": "CPC",
+      "campaignName": "US_EN_GS_P0_NB_Reputation_DSO_Desktop_NA",
+      "clickURL": "https://birdeye.com/cmp/reputation-management-dental-dso/",
+      "leadURL": "https://birdeye.com/cmp/reputation-management-dental-dso/",
+      "MQLDate": "2026-01-14T10:30:00",
+      "buyingIntent": "Actively looking for a solution",
+      "formResponses": {
+        "numberOfLocations": "1000+",
+        "currentChallenge": "Our current platform is not keeping up with our growth and reporting needs have outpaced what we have in place.",
+        "whatAreYouLookingFor": "Enterprise-grade patient experience management with rollup reporting at the DSO level.",
+        "timeline": "Next 1-3 months"
+      },
+      "signalStrength": "High",
+      "notes": "Tom re-engaged inbound 16 months after the deal closed lost. His form response directly references reporting gaps — the same issue Rachel raised. This strongly suggests Reputation.com has not delivered on the reporting promise that won them the deal. This is a high-priority re-entry with a warm champion who was already sold on BirdEye."
+    },
+    {
+      "id": "LEAD-ASD-002",
+      "contact": {
+        "name": "Jennifer Cross",
+        "title": "Director of Patient Experience",
+        "email": "jcross@aspendental.com",
+        "phone": "312-555-0391",
+        "linkedIn": "linkedin.com/in/jennifercross"
+      },
+      "leadSource": "Webinar Registration",
+      "channel": "Email",
+      "campaignSource": "Marketo",
+      "campaignMedium": "Email",
+      "campaignName": "US_EN_EM_Webinar_PatientExperience_DSO_2025",
+      "clickURL": "https://birdeye.com/webinar/patient-experience-dso-2025/",
+      "leadURL": "https://birdeye.com/webinar/patient-experience-dso-2025/",
+      "MQLDate": "2025-11-20T14:00:00",
+      "buyingIntent": "Researching solutions",
+      "formResponses": {
+        "numberOfLocations": "1000+",
+        "currentChallenge": "We lack visibility into patient satisfaction trends at the office level before problems escalate.",
+        "whatAreYouLookingFor": "Proactive patient experience monitoring across all locations.",
+        "timeline": "Next 6 months"
+      },
+      "signalStrength": "Medium",
+      "notes": "Jennifer is a new contact not previously engaged. Her pain point around proactive monitoring aligns directly with Insights AI. She registered for a patient experience webinar independently of Tom's re-engagement, suggesting the problem is being felt across multiple departments. Two active contacts from the same account in a 60-day window is a strong buying signal."
+    }
+  ],
+
+  "syntheticDataNotes": {
+    "archetype": "A",
+    "firstPartyRichness": "Rich",
+    "hasOpportunity": true,
+    "hasTranscript": true,
+    "hasLeadActivity": true,
+    "scoringContext": "This is a high-priority account. A $210K deal reached Negotiate stage, was lost to an incumbent on reporting and switching risk — not price or fit. The original champion Tom Garrity has re-engaged inbound 16 months later citing the same reporting gaps that cost BirdEye the deal. A second new contact has independently shown intent. Reputation.com almost certainly underdelivered on enterprise reporting. Score should be 8 to 9 out of 10.",
+    "outreachType": "Warm re-engagement — reference prior relationship, lead with what has changed, go above Tom to Rachel",
+    "keyNarrative": "BirdEye lost this deal on reporting and switching risk. Reputation.com won and almost certainly has not delivered. Tom is back inbound. The re-engagement play is to go back in through Tom, arm him to rebuild the internal case, and get Rachel on a call before the renewal window closes."
+  }
+}

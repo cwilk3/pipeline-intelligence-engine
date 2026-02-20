@@ -1,0 +1,80 @@
+{
+  "account": {
+    "name": "ServiceMaster",
+    "website": "https://www.servicemaster.com",
+    "industry": "Home Services",
+    "vertical": "Home Services / Franchise",
+    "locationCount": 4500,
+    "headquarters": "Memphis, TN",
+    "description": "A leading provider of essential home and commercial services, operating over 4,500 franchise and company-owned locations across multiple brands including ServiceMaster Clean, ServiceMaster Restore, Merry Maids, and Terminix.",
+    "archetype": "C",
+    "archetypeLabel": "Cold with intent signals — no previous opportunity, no transcripts, two recent lead activities from a single motivated contact"
+  },
+
+  "opportunities": [],
+
+  "transcripts": [],
+
+  "leads": [
+    {
+      "id": "LEAD-SMR-001",
+      "contact": {
+        "name": "Greg Tillman",
+        "title": "Director of Franchise Marketing",
+        "email": "gtillman@servicemaster.com",
+        "phone": "901-555-0219",
+        "linkedIn": "linkedin.com/in/gregtillman"
+      },
+      "leadSource": "Form Fill",
+      "channel": "Paid Search",
+      "campaignSource": "Google",
+      "campaignMedium": "CPC",
+      "campaignName": "US_EN_GS_P0_NB_LocalMarketing_HomeServices_Desktop_NA",
+      "clickURL": "https://birdeye.com/cmp/local-marketing-home-services/",
+      "leadURL": "https://birdeye.com/cmp/local-marketing-home-services/",
+      "MQLDate": "2025-11-18T09:45:00",
+      "buyingIntent": "Actively looking for a solution",
+      "formResponses": {
+        "numberOfLocations": "1000+",
+        "currentChallenge": "Our franchisees are supposed to manage their own local marketing but most of them do not have the time or expertise. The result is a massively inconsistent brand presence across markets.",
+        "whatAreYouLookingFor": "A platform that takes local marketing off franchisees plates while giving corporate the visibility and control we need.",
+        "timeline": "Next 3-6 months"
+      },
+      "signalStrength": "High",
+      "notes": "Greg is the franchise marketing lead — the person who owns this problem directly. His framing around taking local marketing off franchisees plates is a textbook BirdEye use case. First touch in November."
+    },
+    {
+      "id": "LEAD-SMR-002",
+      "contact": {
+        "name": "Greg Tillman",
+        "title": "Director of Franchise Marketing",
+        "email": "gtillman@servicemaster.com",
+        "phone": "901-555-0219",
+        "linkedIn": "linkedin.com/in/gregtillman"
+      },
+      "leadSource": "Pricing Page Visit",
+      "channel": "Direct",
+      "campaignSource": "Direct",
+      "campaignMedium": "Direct",
+      "campaignName": null,
+      "clickURL": "https://birdeye.com/pricing/",
+      "leadURL": "https://birdeye.com/pricing/",
+      "MQLDate": "2026-01-12T11:10:00",
+      "buyingIntent": "Actively looking for a solution",
+      "formResponses": null,
+      "signalStrength": "High",
+      "notes": "Greg visited the BirdEye pricing page directly 55 days after his original form fill. No form submitted but the pricing page visit is a strong buying signal — he is now evaluating cost. This is the moment to engage before he gets a number from a competitor. Immediate outreach recommended."
+    }
+  ],
+
+  "syntheticDataNotes": {
+    "archetype": "C",
+    "firstPartyRichness": "Intent signals only — no opp, no transcript",
+    "hasOpportunity": false,
+    "hasTranscript": false,
+    "hasLeadActivity": true,
+    "scoringContext": "No prior relationship but Greg has shown two high-quality signals in 55 days — a targeted form fill followed by a direct pricing page visit. The pricing page visit in particular indicates he is past research mode and into evaluation mode. Score should reflect strong intent without confirmed budget or stakeholder map. Likely 6 out of 10.",
+    "outreachType": "Sharp cold outreach — no prior relationship, lead with franchise marketing intelligence specific to home services, reference the complexity of managing multi-brand franchise presence without being presumptuous about what they currently have",
+    "keyNarrative": "Greg filled out a form in November and visited the pricing page in January. He is evaluating BirdEye right now. Every day without outreach is a day a competitor could get to him first."
+  }
+}
